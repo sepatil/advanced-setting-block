@@ -1,0 +1,50 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "create-block/advanced-settings-block",
+  "version": "0.1.0",
+  "title": "Advanced Settings Block",
+  "category": "widgets",
+  "icon": "smiley",
+  "description": "Example block scaffolded with Create Block tool.",
+  "example": {},
+  "supports": {
+    "html": false
+  },
+  "attributes": {
+    "content": {
+      "type": "string",
+      "source": "html",
+      "selector": "p"
+    },
+    "fontSize": {
+      "type": "number",
+      "default": 16
+    },
+    "textColor": {
+      "type": "string",
+      "default": "#000"
+    },
+    "bgColor": {
+      "type": "string",
+      "default": "#ffffff"
+    },
+    "showBorder": {
+      "type": "boolean",
+      "default": false
+    },
+    "borderStyle": {
+      "type": "string",
+      "default": "solid"
+    },
+    "borderRadius": {
+      "type": "number",
+      "default": 0
+    }
+  },
+  "textdomain": "advanced-settings-block",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "viewScript": "file:./view.js"
+}
